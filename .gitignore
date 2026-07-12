@@ -1,0 +1,10 @@
+.worktrees/
+.venv/
+__pycache__/
+.pytest_cache/
+artifacts/*.png
+assets/templates/*.png
+.superpowers/
+work/
+outputs/*.exe
+!outputs/TT2Control.exe
